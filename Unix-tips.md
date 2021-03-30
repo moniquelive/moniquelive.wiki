@@ -6,6 +6,7 @@
 for a in {a-z}; do echo $a - `ls /bin/${a}* | wc -l`; done
 ```
 - (PYTHON) para formatar um json que saiu na stdout: `curl -s https://postman-echo.com/get\?foo1\=bar1\&foo2\=bar2 | python3 -m json.tool`
+- (BASH/ZSH) Para não salvar um comando no histórico, comece ele com um ou mais espaços.
 
 ## Desktop Environment
 
