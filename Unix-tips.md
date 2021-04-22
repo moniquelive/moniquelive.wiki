@@ -8,6 +8,7 @@ for a in {a-z}; do echo $a - `ls /bin/${a}* | wc -l`; done
 - (PYTHON) para formatar um json que saiu na stdout: `curl -s https://postman-echo.com/get\?foo1\=bar1\&foo2\=bar2 | python3 -m json.tool`
 - (BASH/ZSH) Para não salvar um comando no histórico, comece ele com um ou mais espaços.
 - (BASH/ZSH) Para guardar o comando digitado, e permitir digitar um segundo, digite `ALT+Q`, depois de executar o segundo comando, o comando salvo volta pro prompt.
+- (PYTHON) Para criar um webserver na pasta atual: `python3 -m http.server [porta]`
 
 ## Desktop Environment
 
