@@ -1,6 +1,7 @@
 # 2021-05-01
 
 ## Monique
+- [ ] http://tsoding.org/emoteJAM/
 - [ ] https://hashnode.com/
 - [ ] https://github.com/taichi-dev/taichi
 - [ ] https://networkop.co.uk/post/2021-03-ebpf-intro/
