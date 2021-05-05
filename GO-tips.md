@@ -25,7 +25,7 @@ COPY --from=builder /usr/share/zoneinfo /usr/share/zoneinfo
 ### para usar chamadas de API com https (tls):
 * no passo builder:
 ```dockerfile
-RUN apk add --no-cache upx binutils git ca-certificates && update-ca-certificates
+RUN apk add --no-cache ca-certificates && update-ca-certificates
 ```
 
 * no passo de criação da imagem:
