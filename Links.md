@@ -12,6 +12,8 @@
 
 ## Lion / Geografia
 - [ ] https://theuselessweb.com/
+- [ ] https://matrix.org/
+- [ ] https://noiseprotocol.org/
 
 # 2021-05-01
 
