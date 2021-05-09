@@ -1,3 +1,18 @@
+# 2021-05-08
+
+## Monique
+- [ ] sobre gorilla websocket: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/
+- [ ] Demo Party em 2021: https://www.demoparty.net/inercia/momentum-4
+- [ ] https://github.com/danistefanovic/build-your-own-x#build-your-own-operating-system
+- [ ] https://pointerpointer.com/
+
+## Cabral
+- [ ] https://mycreativetype.com/
+- [ ] https://manualdousuario.net/newsletters-brasileiras/
+
+## Lion / Geografia
+- [ ] https://theuselessweb.com/
+
 # 2021-05-01
 
 ## Monique
