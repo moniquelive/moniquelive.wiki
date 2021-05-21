@@ -9,6 +9,7 @@ for a in {a-z}; do echo $a - `ls /bin/${a}* | wc -l`; done
 - (BASH/ZSH) Para não salvar um comando no histórico, comece ele com um ou mais espaços.
 - (BASH/ZSH) Para guardar o comando digitado, e permitir digitar um segundo, digite `ALT+Q`, depois de executar o segundo comando, o comando salvo volta pro prompt.
 - (PYTHON) Para criar um webserver na pasta atual: `python3 -m http.server [porta]`
+- (GREP) Para excluir a própria busca no resultado, envolva a primeira letra entre `[]`: `ps ax | grep '[d]ocker'`
 
 ## Desktop Environment
 
