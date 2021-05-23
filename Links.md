@@ -1,3 +1,16 @@
+# 2021-05-23
+
+## Monique
+- [ ] https://wiki.c2.com/
+- [ ] https://www.flow.club/
+
+Twitchers que curtimos
+- [ ] https://www.twitch.tv/jessutv
+- [ ] https://www.twitch.tv/pykamusic
+
+## Lion
+- [ ] https://www.whosampled.com/
+
 # 2021-05-08
 
 ## Monique
