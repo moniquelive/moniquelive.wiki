@@ -9,7 +9,7 @@ for a in {a-z}; do echo $a - `ls /bin/${a}* | wc -l`; done
 - `#shell` Para não salvar um comando no histórico, comece ele com um ou mais espaços.
 - `#shell` Para guardar o comando digitado, e permitir digitar um segundo, digite `ALT+Q`, depois de executar o segundo comando, o comando salvo volta pro prompt.
 - `#python` Para criar um webserver na pasta atual: `python3 -m http.server [porta]`
-- `#grep Para excluir a própria busca no resultado, envolva a primeira letra entre `[]`: `ps ax | grep '[d]ocker'`
+- `#grep` Para excluir a própria busca no resultado, envolva a primeira letra entre `[]`: `ps ax | grep '[d]ocker'`
 
 ## Desktop Environment
 
