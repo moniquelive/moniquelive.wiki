@@ -1,3 +1,47 @@
+# 2021-06-12
+
+## Lion
+- [ ] [Alternativa a Heroku](https://vercel.com/docs/serverless-functions/supported-languages)
+- [ ] https://www.hashcut.com/
+- [ ] https://multitwitch.tv/julialabs/jessutv/punkdodevops/umataldetatiana
+
+## Katrio
+- [ ] https://github.com/iuricode/recursos-gratuitos
+
+## cabralBDRip
+- [ ] https://ohshitgit.com/
+- [ ] https://learn.liquibase.com/
+- [ ] https://www.arp242.net/go-easy.html
+
+## = M =
+- [ ] [Base16](http://chriskempson.com/projects/base16/)
+- [ ] https://aws.amazon.com/free/
+- [ ] https://www.youtube.com/c/OSomdok7oficial
+- [ ] https://github.com/iptv-org/iptv
+- [ ] [System76 Blog — Things We Love About Our Brand New, Fully...](https://blog.system76.com/post/651713999687270400/things-we-love-about-our-brand-new-fully/amp?\_\_twitter\_impression=true)
+
+[[Tutorial de Rust]]
+
+## Fukutu
+- [ ] https://www.youtube.com/watch?v=SCL70wik3Ts&list=PLt_f2ildHl1lZdx8R3CjjH50R8EV6d7CH
+
+## Carolis
+- [ ] https://github.com/fogleman/gg
+
+## Iagor
+- [ ] https://github.com/asweigart/pyautogui
+- [ ] https://learngitbranching.js.org/?locale=pt_BR
+- [ ] https://rahuldkjain.github.io/gh-profile-readme-generator/
+
+## Tibau
+- [ ] https://store.steampowered.com/app/880940/Pummel_Party/
+
+### Iniciantes:
+- [ ] https://github.com/he4rt/4noobs
+- [ ] https://roadmap.sh/
+- [ ] https://github.com/hideraldus13/roadmap-do-desenvolvedor-web
+
+
 # 2021-05-23
 
 ## Monique
