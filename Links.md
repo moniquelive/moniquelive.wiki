@@ -20,8 +20,6 @@
 - [ ] https://github.com/iptv-org/iptv
 - [ ] [System76 Blog — Things We Love About Our Brand New, Fully...](https://blog.system76.com/post/651713999687270400/things-we-love-about-our-brand-new-fully/amp?\_\_twitter\_impression=true)
 
-[[Tutorial de Rust]]
-
 ## Fukutu
 - [ ] https://www.youtube.com/watch?v=SCL70wik3Ts&list=PLt_f2ildHl1lZdx8R3CjjH50R8EV6d7CH
 
