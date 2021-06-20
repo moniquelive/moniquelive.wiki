@@ -1,3 +1,21 @@
+# 2021-06-19
+
+## Lion
+- [x] https://m3o.com/
+- [x] https://www.failory.com/
+- [x] https://poolsuite.net/
+- [x] https://app.daily.dev/
+
+## Monique
+- [x] https://www.reactivemanifesto.org/
+- [x] https://www.demoparty.net/forndata/forndata-summer-2021/news/1721-open-for-registrations.html
+- [x] https://www.netflix.com/title/80149259
+- [x] [Memory Locality](http://www.cs.cornell.edu/courses/cs3110/2011sp/Recitations/rec23-locality/locality.htm)
+
+## Arnoldz
+- [x] https://gowebexamples.com/
+
+
 # 2021-06-12
 
 ## Lion
