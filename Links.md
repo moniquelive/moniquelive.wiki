@@ -1,3 +1,19 @@
+# 2021-08-07
+
+## = M =
+- https://github.com/ibraheemdev/modern-unix
+- https://github.com/trapd00r/LS_COLORS
+- https://chuck.cs.princeton.edu/release/files/chuck_manual.pdf
+
+## Lion
+- https://www.keymailer.co/
+- https://blog.replit.com/nix_web_app
+- https://appwrite.io/
+
+## Reinaldo0692
+- http://terminal.sexy
+
+---
 # 2021-07-17
 
 ## CabralBDRip
@@ -17,6 +33,7 @@
 - https://tryhackme.com/
 - https://www.hackthebox.eu/
 
+---
 # 2021-06-19
 
 ## Lion
@@ -34,7 +51,7 @@
 ## Arnoldz
 - https://gowebexamples.com/
 
-
+---
 # 2021-06-12
 
 ## Lion
@@ -76,7 +93,7 @@
 - https://roadmap.sh/
 - https://github.com/hideraldus13/roadmap-do-desenvolvedor-web
 
-
+---
 # 2021-05-23
 
 ## Monique
@@ -90,6 +107,7 @@ Twitchers que curtimos
 ## Lion
 - https://www.whosampled.com/
 
+---
 # 2021-05-08
 
 ## Monique
@@ -107,6 +125,7 @@ Twitchers que curtimos
 - https://matrix.org/
 - https://noiseprotocol.org/
 
+---
 # 2021-05-01
 
 ## Monique
